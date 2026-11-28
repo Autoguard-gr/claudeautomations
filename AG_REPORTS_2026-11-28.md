@@ -82,3 +82,9 @@ AG ADDRESSHUNTER (21:33)
 
 AG GHOSTWRITER (22:32)
 - Εισερχόμενα 24 ωρών: κανένα νέο μήνυμα πελάτη ή της Γενικής. Στάλθηκαν 0, αλλαγές 0.
+
+AG ΚΑΤΑΓΡΑΦΗ (23:41)
+- Το Drive create_file θέλει έγκριση, που χάνεται στις επανεκκινήσεις. Γι' αυτό τα αντίγραφα αποθηκεύτηκαν στο repo GitHub (branch claude/optimistic-cray-drhfbd) και όχι στον φάκελο «AG Αυτοματισμοί» του Drive:
+  - AG_REPORTS_2026-11-28.md: όλες οι αναφορές της ημέρας (στο Gmail δεν υπάρχει κανένα [REPORT] της ημέρας).
+  - AG_LESSONS_BACKUP.md: 8 πρόχειρα [LESSONS]. Τα [CONFIG] (κλειδιά API) δεν ανέβηκαν στο GitHub, έμειναν μόνο στο Gmail.
+  - AG_PROMPTS_BACKUP.md: τα prompts των 13 αυτοματισμών AG (δεν άλλαξαν από 12/11, όλοι enabled).
