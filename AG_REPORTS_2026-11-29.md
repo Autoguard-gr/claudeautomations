@@ -20,3 +20,12 @@ AG PARCELCHASER (07:07)
 - #1701 και #1714: άρνηση παραλαβής. #1712: 5 αποτυχίες. Για κανένα δεν στέλνεται email.
 - #1676: η προθεσμία έληξε 28/11, χωρίς παραλαβή. Τελευταία κίνηση «Παραμονή με συνεννόηση» 28/11.
 - Νέες επιστροφές: καμία.
+
+AG CHAINKEEPER (07:15)
+⚠️ 1. Καμία αναφορά [REPORT] στο Gmail από 20/11. Αιτία: το Gmail create_draft, το Shopify graphql_query/graphql_mutation και το Drive create_file θέλουν έγκριση σε κάθε κλήση, και η έγκριση χάνεται με κάθε επανεκκίνηση της συνεδρίας. Οι αναφορές γράφονται στο GitHub (AG_REPORTS_ΕΕΕΕ-ΜΜ-ΗΗ.md).
+⚠️ 2. Το ADDRESSHUNTER δεν μπόρεσε να ελέγξει καμία νέα παραγγελία στις 28/11. Το GHOSTWRITER και το PARCELCHASER κάνουν μόνο έλεγχο χωρίς ενέργειες.
+- Scheduled tasks (list_triggers 28/11 23:41): και οι 13 υπάρχουν, enabled, χωρίς ended_reason ή suspension_reason, last_run SUCCEEDED, με next_run_at.
+- Συνδέσεις: get-shop-info = Autoguard.gr ✔. Gmail ανάγνωση info@autoguard.gr ✔. Drive «AG ΚΟΙΝΟΙ ΚΑΝΟΝΕΣ»: δεν ελέγχθηκε αυτή τη φορά.
+- Μέγεθος [LESSONS]: όλα κάτω από 12.000 (το μεγαλύτερο είναι το ΚΟΙΝΑ με 9.141).
+- Courier: το AfterSales της Γενικής απαντά (218 αποστολές 07:07). BOX NOW: δεν ελέγχθηκε.
+ΤΙ ΚΑΝΕΙ Ο ΣΠΗΛΙΟΣ: στην επόμενη κάρτα έγκρισης για Shopify, Gmail ή Drive πάτα «Να επιτρέπεται πάντα».
