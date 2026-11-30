@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Shopify__get-shop-info",
+      "mcp__Shopify__graphql_query",
+      "mcp__Shopify__graphql_mutation",
+      "mcp__Shopify__graphql_schema",
+      "mcp__Gmail",
+      "mcp__Google_Drive",
+      "mcp__Meta_Ads__get_account_info",
+      "mcp__Meta_Ads__get_insights",
+      "mcp__Meta_Ads__get_campaigns",
+      "mcp__Meta_Ads__get_ads",
+      "mcp__Meta_Ads__get_account_activities",
+      "mcp__claude-code-remote__list_triggers"
+    ]
+  }
+}
