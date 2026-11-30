@@ -139,3 +139,10 @@ AG GHOSTWRITER (16:33)
 
 ## AG GHOSTWRITER (22:33)
 - Εισερχόμενα 24 ωρών: μόνο Βαμβακάς και TikTok. Κανένα μήνυμα πελάτη ή Γενικής. Στάλθηκαν 0, αλλαγές 0.
+
+## AG ΚΑΤΑΓΡΑΦΗ (23:42)
+- Drive create_file θέλει έγκριση που χάνεται, οπότε τα αντίγραφα κρατιούνται στο GitHub (branch claude/optimistic-cray-drhfbd):
+  - Αναφορές 30/11: AG_REPORTS_2026-11-30.md (όλα τα τρεξίματα της ημέρας) + AG_LEDGER_2026-11-30.md. Πρόχειρα [REPORT] στο Gmail σήμερα: 0.
+  - Μαθήματα: AG_LESSONS_BACKUP.md. Κανένα [LESSONS] δεν άλλαξε σήμερα (καμία εγγραφή στο Gmail δεν έγινε).
+  - Prompts: AG_PROMPTS_BACKUP.md. Κατά το list_triggers 19:57, κανένα AG prompt δεν άλλαξε μετά τις 12/11 (updated_at), άρα το backup ισχύει.
+- Drive «AG Αναφορές 2026-11-30», «AG Μαθήματα backup», «AG Prompts backup»: ΔΕΝ ανέβηκαν (create_file χωρίς έγκριση).
