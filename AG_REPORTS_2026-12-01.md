@@ -108,3 +108,6 @@ AG αναφορές 01/12/2026. Γράφονται σε αρχείο, γιατί
 ## AG GHOSTWRITER (16:33)
 ⚠️ Google Workspace (workspace-noreply@google.com, 01/12 16:10): «Payment failure: Google Workspace Business Starter for autoguard.gr». Η τελευταία πληρωμή απέτυχε. Αν δεν διορθωθεί, ΑΝΑΣΤΟΛΗ όλων των υπηρεσιών (και του info@autoguard.gr) στις 04/01/2027. Διόρθωση: admin.google.com → Χρεώσεις (Billing) → επανάληψη πληρωμής ή νέα μέθοδος πληρωμής, ή επικοινωνία με την τράπεζα.
 - Λοιπά εισερχόμενα: BOX NOW «Το δέμα #6517022454 σας περιμένει!», TikTok. Κανένα μήνυμα πελάτη ή Γενικής. Στάλθηκαν 0, αλλαγές 0.
+
+## AG ADDRESSHUNTER (17:33)
+- Γράφεται πριν τη δοκιμή: Shopify graphql_query ζητά έγκριση· αν χαθεί, καμία αλλαγή, κανένα email.
