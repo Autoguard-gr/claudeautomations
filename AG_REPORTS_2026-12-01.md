@@ -152,3 +152,11 @@ AG αναφορές 01/12/2026. Γράφονται σε αρχείο, γιατί
 
 ## AG GHOSTWRITER (22:32)
 - Εισερχόμενα: τίποτα νέο από 20:32 (Γενική παραστατικό, Google Workspace ×2 ήδη αναφερθέντα, BOX NOW, TikTok). Κανένα μήνυμα πελάτη ή prg@. Στάλθηκαν 0, αλλαγές 0.
+
+## AG ΚΑΤΑΓΡΑΦΗ (23:42)
+- Drive create_file θέλει έγκριση που χάνεται → τα αντίγραφα μένουν στο GitHub (branch claude/optimistic-cray-drhfbd):
+  - Αναφορές 01/12: AG_REPORTS_2026-12-01.md (όλα τα τρεξίματα της ημέρας). Πρόχειρα [REPORT] στο Gmail σήμερα: 0.
+  - Νέο αρχείο ημέρας: AG_GENIKI_KATASTIMATA.txt (STOREHOURS, 260 καταστήματα).
+  - Μαθήματα: AG_LESSONS_BACKUP.md (καμία εγγραφή [LESSONS] σήμερα).
+  - Prompts: AG_PROMPTS_BACKUP.md· list_triggers 07:15 έδειξε όλα τα AG prompts χωρίς αλλαγή μετά τις 12/11.
+- Drive «AG Αναφορές 2026-12-01», «AG Μαθήματα backup», «AG Prompts backup»: ΔΕΝ ανέβηκαν.
