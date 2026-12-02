@@ -39,7 +39,7 @@ Repo: autoguard-gr/claudeautomations, branch `claude/optimistic-cray-drhfbd`
 
 Διαδικασία μεταφοράς:
 1. Για κάθε AG trigger: `create_trigger` με το ίδιο όνομα, cron και prompt, δεμένο σε ΑΥΤΗ τη νέα συνεδρία, connectors: Shopify, Gmail, Google Drive (και Meta Ads όπου το prompt το χρειάζεται).
-2. Μετά, στα παλιά: `update_trigger enabled=false` (ΟΧΙ delete: το delete μπορεί να σβήσει συνεδρίες).
+2. ΕΓΙΝΕ ΗΔΗ 02/12 12:28: τα 13 παλιά απενεργοποιήθηκαν (enabled=false) από την παλιά συνεδρία. ΟΧΙ delete. Τα prompts τους διαβάζονται ακόμα με list_triggers. Οι νέοι CHAINKEEPER/BRIEFING πρέπει να αγνοούν τα απενεργοποιημένα με τα παλιά ids του πίνακα (αλλιώς ψεύτικοι συναγερμοί).
 3. `list_triggers` για επιβεβαίωση: 13 νέα ενεργά, 13 παλιά απενεργοποιημένα.
 
 Κάθε εκτέλεση: εκτέλεση, προσθήκη αναφοράς στο `AG_REPORTS_<ημερομηνία>.md`, commit + push στο branch, σύντομη περίληψη στα ελληνικά.
